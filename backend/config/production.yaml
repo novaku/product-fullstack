@@ -1,0 +1,23 @@
+app:
+  port: "8080"
+  env: production
+
+db:
+  host: ""         # override via DB_HOST env var
+  port: "3306"     # override via DB_PORT env var
+  user: ""         # override via DB_USER env var
+  password: ""     # override via DB_PASSWORD env var
+  name: ""         # override via DB_NAME env var
+
+redis:
+  host: ""         # override via REDIS_HOST env var
+  port: "6379"     # override via REDIS_PORT env var
+  password: ""     # override via REDIS_PASSWORD env var
+  db: 0            # override via REDIS_DB env var
+
+rabbitmq:
+  url: ""          # override via RABBITMQ_URL env var
+
+jwt:
+  secret: ""       # override via JWT_SECRET env var
+  expiry_hours: 72 # override via JWT_EXPIRY_HOURS env var

@@ -1,0 +1,26 @@
+# Binaries
+backend/bin/
+*.exe
+*.out
+
+# Go
+backend/vendor/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+backend/.env
+**/.env.local
+**/.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
